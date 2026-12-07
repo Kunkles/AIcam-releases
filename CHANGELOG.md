@@ -1,5 +1,42 @@
 # Changelog
 
+## 0.8.3
+
+### Tested on a real ALEXA, and fixed where it was wrong
+
+Until now AIcam had only ever talked to fake cameras built from ARRI's menu
+simulators. On a real ALEXA Mini LF, one assumption turned out to be wrong:
+a real camera publishes the choices in a list setting — EI, ND, gamma,
+centre mark — as numbered positions, never by name. And when it is sent a
+name, it doesn't refuse it: it picks the first option and says it worked.
+
+What that meant for 0.8.2 on a real camera:
+
+- **"n 6" took the ND out**, and "flip it" set no flip — both reported as done.
+- Show me log, 709 and the look, the centre mark, shading and frame rate
+  were refused, as if the camera didn't have them.
+- Loading a look switched the camera to a look slot that doesn't exist, and
+  reported success.
+- Framelines could not be loaded at all.
+
+Now AIcam reads each camera's own names for its options from the camera,
+and sends what the camera's own Web Remote sends. **Every change is read
+back**, so a change the camera accepted but didn't make is reported, never
+claimed. Framelines and looks load the way the Web Remote loads them, and
+undo puts them back. Asking for a frameline by ratio picks the one for the
+sensor format you're in. Presets remember names, so a preset saved on one
+model means the same thing on another. A camera now says which letter it
+is when AIcam finds it.
+
+If a camera is set to copy SDI 1 onto SDI 2, AIcam sets SDI 1 and lets
+SDI 2 follow.
+
+All of the above was checked on the Mini LF, with real phrases, and undone
+again. White balance, tint and shutter already worked, and still do.
+
+Frame rate goes the same tested way as EI, but changing a camera's project
+rate hasn't itself been tried on a real one yet.
+
 ## 0.8.2
 
 ### When the Mac can't recognise speech, it says so
