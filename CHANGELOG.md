@@ -1,5 +1,68 @@
 # Changelog
 
+## 0.8.4
+
+### Setups: your own list of changes, said by one name
+
+Press **Setups** in the toolbar, then **+ Setup**. Give it a name you'd say
+— "coral lens setup" — and add the steps, in the order you want them:
+
+    1. sensor 3.4K S35
+    2. two x anamorphic
+    3. frameline 2.39
+    4. look coral
+    5. EI 800
+
+Each step is written the way you'd say it to a camera, just without the
+camera, and AIcam shows what each one does as you type it. Move steps up
+and down, add or remove them, edit the setup later.
+
+Then say **"A camera coral lens setup"** (or "coral lens setup on B", or
+"all cameras coral lens setup"). The steps run in order on that camera.
+If one doesn't work, AIcam stops there and says which, rather than
+carrying on. One **"undo"** puts back everything the setup changed.
+
+Setups are kept in `~/.config/aicam/setups.json`.
+
+### Lenses and sensor modes by voice — separately, or as one setup
+
+Each of these changes only what it says:
+
+- **The lens**: "A camera spherical", "A camera two x anamorphic", "A camera
+  1.5x anamorphic" — the squeeze, and desqueeze on or off for the monitors
+  and viewfinder to match. Nothing else.
+- **The sensor mode**: "A camera sensor 3.4K", "A camera 3.4K S35", "A
+  camera open gate", "A camera sensor UHD" — in the words the camera's own
+  menu uses. If what you said fits more than one mode ("sensor 4.5K"),
+  AIcam lists them and asks you to say which. A resolution on its own isn't
+  enough ("3.2K" could be a colour temperature), so say "sensor" or S35, LF
+  or open gate with it.
+- **The frameline**: "A camera frameline 2.39", as before.
+
+Say **"setup"** and a lens does all three: "A camera 2.39 two x anamorphic
+setup", "A camera 1.78 spherical setup". That sets the sensor mode your
+job shoots that lens in, the squeeze and desqueeze, and the frameline for
+that lens — at the ratio you said, or the one already up. Which sensor
+mode goes with which lens is written in `~/.config/aicam/lenses.json`, by
+squeeze:
+
+    {"sensor": {"1": "OPENGATE_LF", "1.5": "OPEN_GATE", "2": "OPEN_GATE"}}
+
+(`OPENGATE_LF` is 4.5K LF 3:2 Open Gate, `OPEN_GATE` is 3.4K S35 3:2.)
+
+One "undo" puts back whatever the last command changed, setup or not. If
+the camera says a sensor mode change would do anything more — reload its
+firmware, change the project rate — AIcam doesn't make it, and tells you
+what it would have done.
+
+### Anamorphic framelines
+
+"A camera frameline 2.39" now picks the frameline for the lens on the
+camera — the 2x file on a 2x lens — and only from the ones the camera can
+use in the sensor mode it's in. Before, most anamorphic framelines couldn't
+be asked for by ratio at all. Framelines are reported by the name the
+camera's menu shows: "ARRI 2.39 Ana 2.0x".
+
 ## 0.8.3
 
 ### Tested on a real ALEXA, and fixed where it was wrong
