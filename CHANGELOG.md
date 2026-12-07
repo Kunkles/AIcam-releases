@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.8.5
+
+### Fixed: anamorphic setups stopped at the desqueeze
+
+On a real camera, a lens or setup going to an anamorphic squeeze changed
+the squeeze but left the viewfinder desqueeze off, and stopped there. The
+camera only lets desqueeze be switched on once the squeeze is already
+anamorphic, and AIcam was sending both at once. Now the squeeze goes first
+and the desqueeze after it (and the other way round going spherical), and
+undo does the same.
+
 ## 0.8.4
 
 ### Setups: your own list of changes, said by one name
