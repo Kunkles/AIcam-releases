@@ -477,6 +477,22 @@ VOSK_MODEL=models/vosk-model-small-en-us-0.15 \
 
 ## Changelog
 
+### 0.8.6
+
+#### Setups can switch between S35 and LF Open Gate
+
+On an ALEXA Mini LF, going between 3.4K S35 and 4.5K LF Open Gate makes
+the camera reload its software — the same thing its own menu warns you
+about. AIcam used to refuse any sensor change like that. Now a **named
+setup** may make it: AIcam confirms the reload, waits for the camera to
+come back on the new sensor mode, and carries on with the rest of the
+setup. Undoing that setup may reload going back, too.
+
+Said on its own — "A camera open gate" — a sensor change that needs a
+reload is still refused, so a misheard phrase can't restart the camera.
+Any other side effect, like a project rate or gamma change, is still
+refused everywhere.
+
 ### 0.8.5
 
 #### Fixed: anamorphic setups stopped at the desqueeze
