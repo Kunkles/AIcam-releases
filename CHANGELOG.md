@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.8.9
+
+### Magnification
+
+"A camera magnification 115" sets the camera's master magnification
+(100–200 %). "mag one fifteen" and "115 percent" work too, and it can be a
+step in a setup: "open gate · spherical · frameline 1.78 · magnification
+115". On a Mini LF, switching between S35 and LF Open Gate puts
+magnification back to 100 %, so put it after the sensor mode in a setup.
+
 ## 0.8.8
 
 ### Fixed: a setup's frameline still failed after a sensor reload

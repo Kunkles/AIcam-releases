@@ -225,9 +225,15 @@ order, each said the way it would be said to a camera without the camera:
 
 ```
 coral lens setup:   sensor 3.4K S35 · two x anamorphic · frameline 2.39 · look coral · EI 800
+spherical setup:    open gate · spherical · frameline 1.78 · magnification 115
 A camera coral lens setup        → every step, in order, on A
 undo that                        → all of it back
 ```
+
+Magnification is the camera's master magnification, 100–200 %: "A camera
+magnification 115", "mag one fifteen" or "115 percent". On a Mini LF a
+switch between S35 and LF Open Gate puts it back to 100 %, so in a setup
+it goes after the sensor mode.
 
 Every step is understood before anything is sent. A step the camera
 refuses stops the setup there, and says which. They live in
@@ -476,6 +482,16 @@ VOSK_MODEL=models/vosk-model-small-en-us-0.15 \
 ---
 
 ## Changelog
+
+### 0.8.9
+
+#### Magnification
+
+"A camera magnification 115" sets the camera's master magnification
+(100–200 %). "mag one fifteen" and "115 percent" work too, and it can be a
+step in a setup: "open gate · spherical · frameline 1.78 · magnification
+115". On a Mini LF, switching between S35 and LF Open Gate puts
+magnification back to 100 %, so put it after the sensor mode in a setup.
 
 ### 0.8.8
 
