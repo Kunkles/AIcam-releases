@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.8.10
+
+### Magnification in the setup editor
+
+Setups → Add step now has a Magnification section (100, 115, 120 and 150 %),
+alongside sensor mode, lens and frameline. Any other value can be typed,
+"magnification 117" say. Put it after the sensor mode: switching between
+S35 and LF Open Gate puts magnification back to 100 %.
+
 ## 0.8.9
 
 ### Magnification
