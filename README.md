@@ -477,6 +477,20 @@ VOSK_MODEL=models/vosk-model-small-en-us-0.15 \
 
 ## Changelog
 
+### 0.8.7
+
+#### Fixed: a setup's frameline failed straight after a sensor reload
+
+A named setup that switched an ALEXA Mini LF from LF Open Gate to S35
+reloaded the camera, set the squeeze, and then stopped at the frameline
+with "could not finish FramelineLoad (-1030)". For a little while after
+it comes back, the camera still lists the framelines for the sensor mode
+it left, so AIcam picked one that no longer fit. Now, when the camera
+refuses a frameline as not fitting, AIcam reads the list again and picks
+again until it settles (up to 20 seconds), and right after a reload it
+waits for the list to catch up. A failure now names the frameline file it
+tried.
+
 ### 0.8.6
 
 #### Setups can switch between S35 and LF Open Gate
