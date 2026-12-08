@@ -477,6 +477,20 @@ VOSK_MODEL=models/vosk-model-small-en-us-0.15 \
 
 ## Changelog
 
+### 0.8.8
+
+#### Fixed: a setup's frameline still failed after a sensor reload
+
+Going from S35 to LF Open Gate, a named setup reloaded the camera, set
+the squeeze, and then stopped at the frameline: the camera had come back
+but wasn't settled yet. It was still listing the S35 framelines, and it
+briefly stopped answering while it caught up. AIcam now treats a reload
+as finished only once the camera's frameline list has moved to the new
+sensor mode, and it tries again if the camera doesn't answer just after.
+
+A frameline that can't be put up is now named the way the camera's menu
+names it, with the file in brackets: "ARRI 1.78 (ARRI S35OG 1.78.xml)".
+
 ### 0.8.7
 
 #### Fixed: a setup's frameline failed straight after a sensor reload
