@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.8.14
+
+### "a go" is A camera
+
+The recogniser often writes "A camera" down as "a go" — "a go two times
+anamorphic". With no "camera" in it, that went to whichever camera was
+spoken to last, marked as assumed. Now "a go" names camera A, wherever
+it is said: on its own, in your taught phrases, and alongside another
+camera in one breath ("a go n 6 and B camera n 12").
+
 ## 0.8.13
 
 ### A taught squeeze phrase is the whole lens
