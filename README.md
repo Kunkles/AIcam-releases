@@ -483,6 +483,17 @@ VOSK_MODEL=models/vosk-model-small-en-us-0.15 \
 
 ## Changelog
 
+### 0.8.11
+
+#### A setup said without all of its name
+
+"A camera go to Tamashi up" — the recogniser losing the "set" of "setup" —
+was ignored. Now a phrase that would otherwise be refused, but names one
+of your setups by its own words ("Tamashi", "Coral", "Cook"), runs that
+setup. A phrase that already means something else is left alone: "load
+the coral look" is still a look. If two setups share the words ("Tamashi
+Day" and "Tamashi Night", and you only say "Tamashi"), nothing runs.
+
 ### 0.8.10
 
 #### Magnification in the setup editor
