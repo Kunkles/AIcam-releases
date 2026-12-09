@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.8.12
+
+### A lens step in a setup is the whole lens
+
+If you had taught AIcam your own phrase for a lens — "spherical" meaning
+just the squeeze factor — a setup step "spherical" used your phrase, and
+so changed the squeeze but left the desqueeze as it was. A setup's steps
+are written in AIcam's own words, so a lens step there now always does
+the whole lens change: squeeze and desqueeze, in the order the camera
+needs. Said out loud, your taught phrase still means what you taught it.
+
 ## 0.8.11
 
 ### A setup said without all of its name
