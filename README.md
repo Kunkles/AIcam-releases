@@ -483,6 +483,20 @@ VOSK_MODEL=models/vosk-model-small-en-us-0.15 \
 
 ## Changelog
 
+### 0.8.13
+
+#### A taught squeeze phrase is the whole lens
+
+A phrase you taught AIcam for a lens — "A camera two times anamorphic"
+meaning squeeze factor 2.0 — used to set only the squeeze in the project,
+and left the desqueeze on the SDI outputs and the viewfinder as it was.
+Now any taught phrase that sets only the squeeze does the whole lens
+change: the squeeze in the project, and the desqueeze on SDI and the
+viewfinder switched to match (on for anamorphic, off for spherical), in
+the order the camera needs. The confirmation reads "2x anamorphic lens"
+or "spherical lens" rather than "Squeeze factor: 2_0". One undo puts all
+of it back.
+
 ### 0.8.12
 
 #### A lens step in a setup is the whole lens
