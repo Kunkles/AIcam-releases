@@ -483,6 +483,14 @@ VOSK_MODEL=models/vosk-model-small-en-us-0.15 \
 
 ## Changelog
 
+### 0.8.15
+
+#### "b go", "c go" and "d go" too
+
+The same as "a go" in 0.8.14: "b go" is B camera, "c go" is C and "d go"
+is D. A camera that isn't on the job is still refused rather than sent
+somewhere else.
+
 ### 0.8.14
 
 #### "a go" is A camera
