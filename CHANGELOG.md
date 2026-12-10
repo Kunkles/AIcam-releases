@@ -1,5 +1,29 @@
 # Changelog
 
+## 0.9.0
+
+### Playback
+
+"A camera play" puts the camera into playback and plays the last clip.
+From there:
+
+- **Scrub forward**, said again to go faster: 2x, 4x, 8x … 512x.
+  "Fast forward" means the same.
+- **Scrub reverse**, the same backwards from 1x. "Rewind" and "scrub
+  back" mean the same.
+- A speed straight away: "fast forward 8x", "rewind 16 times".
+- **Pause** and **play**. "Stop" pauses.
+- **Next clip** and **previous clip**.
+- **Back to live** (or "stop playback") leaves playback.
+
+Each camera card in the console has the same controls as buttons, for
+when it is too loud to be heard.
+
+It is the camera's own playback, driven the way its Web Remote's
+playback controls drive it. Playback only starts from standby, never
+while the camera is recording, and nothing in it changes a setting or
+goes into the undo history. Not yet tried on a real camera.
+
 ## 0.8.16
 
 ### A play button for each setup

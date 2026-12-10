@@ -244,6 +244,30 @@ list has a **Play** button: with more than one camera on the job it asks
 which (or all of them). Pressing it is exactly saying "A camera" and the
 name — the same checks, the same console line, the same undo.
 
+## Playback
+
+Reviewing a take without reaching for the camera:
+
+```
+A camera play                 → into playback, playing the last clip
+A camera scrub forward        → 2x forward; say it again for 4x, 8x … 512x
+A camera scrub reverse        → 1x reverse; again for 2x, 4x …
+A camera fast forward 8x      → straight to a speed (rewind 16x, too)
+A camera pause / play
+A camera next clip / previous clip
+A camera back to live         → out of playback ("stop playback" too)
+```
+
+"Rewind", "scrub back", "fast forward" and "stop" (which pauses) work too,
+and "a go …" is A camera here as everywhere. Each camera card in the
+console has the same controls as buttons, for when it is too loud to be
+heard.
+
+It is the camera's own playback, driven the way its Web Remote's playback
+controls drive it. Playback only starts from standby: never while the
+camera is recording. Nothing in it changes a setting, and none of it goes
+into the undo history. Not yet tried on a real camera.
+
 ## Presets: a setup worth a name
 
 Switching between anamorphic and spherical is three or four settings on
@@ -487,6 +511,30 @@ VOSK_MODEL=models/vosk-model-small-en-us-0.15 \
 ---
 
 ## Changelog
+
+### 0.9.0
+
+#### Playback
+
+"A camera play" puts the camera into playback and plays the last clip.
+From there:
+
+- **Scrub forward**, said again to go faster: 2x, 4x, 8x … 512x.
+  "Fast forward" means the same.
+- **Scrub reverse**, the same backwards from 1x. "Rewind" and "scrub
+  back" mean the same.
+- A speed straight away: "fast forward 8x", "rewind 16 times".
+- **Pause** and **play**. "Stop" pauses.
+- **Next clip** and **previous clip**.
+- **Back to live** (or "stop playback") leaves playback.
+
+Each camera card in the console has the same controls as buttons, for
+when it is too loud to be heard.
+
+It is the camera's own playback, driven the way its Web Remote's
+playback controls drive it. Playback only starts from standby, never
+while the camera is recording, and nothing in it changes a setting or
+goes into the undo history. Not yet tried on a real camera.
 
 ### 0.8.16
 
