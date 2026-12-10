@@ -239,6 +239,11 @@ Every step is understood before anything is sent. A step the camera
 refuses stops the setup there, and says which. They live in
 `~/.config/aicam/setups.json`, which the Python engine reads too.
 
+Where it is too loud to be heard, or to try one out, each setup in the
+list has a **Play** button: with more than one camera on the job it asks
+which (or all of them). Pressing it is exactly saying "A camera" and the
+name — the same checks, the same console line, the same undo.
+
 ## Presets: a setup worth a name
 
 Switching between anamorphic and spherical is three or four settings on
@@ -482,6 +487,24 @@ VOSK_MODEL=models/vosk-model-small-en-us-0.15 \
 ---
 
 ## Changelog
+
+### 0.8.16
+
+#### A play button for each setup
+
+For a set too loud for the microphone, and for trying a setup out while
+you work on it: each setup in **Setups** now has a **Play** button. With
+one camera on the job it plays on that camera; with more, it asks which
+camera, or all of them. Pressing it does exactly what saying "A camera"
+and the setup's name does: the same steps in the same order, the same
+refusals, the same line in the console (marked as the play button) and
+the same one undo. What happened shows under the list. One setup plays
+at a time.
+
+#### "e go" to "h go" too
+
+"e go", "f go", "g go" and "h go" now name cameras E to H, the way "a go"
+to "d go" do.
 
 ### 0.8.15
 

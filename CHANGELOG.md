@@ -1,5 +1,23 @@
 # Changelog
 
+## 0.8.16
+
+### A play button for each setup
+
+For a set too loud for the microphone, and for trying a setup out while
+you work on it: each setup in **Setups** now has a **Play** button. With
+one camera on the job it plays on that camera; with more, it asks which
+camera, or all of them. Pressing it does exactly what saying "A camera"
+and the setup's name does: the same steps in the same order, the same
+refusals, the same line in the console (marked as the play button) and
+the same one undo. What happened shows under the list. One setup plays
+at a time.
+
+### "e go" to "h go" too
+
+"e go", "f go", "g go" and "h go" now name cameras E to H, the way "a go"
+to "d go" do.
+
 ## 0.8.15
 
 ### "b go", "c go" and "d go" too
